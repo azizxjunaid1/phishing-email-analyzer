@@ -1,4 +1,4 @@
-# 🎣 Phishing Email Analyzer
+## 🎣 Phishing Email Analyzer
 
 > Python tool that analyzes email headers, body content, and attachments to detect phishing indicators — mapping findings to MITRE ATT&CK T1566.
 
